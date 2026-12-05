@@ -496,7 +496,7 @@ jobs:
         if: steps.context.outputs.status == 'review'
         # A step timeout is a failure (publishes a notice); a job timeout reads as cancelled.
         timeout-minutes: 20
-        uses: anthropics/claude-code-action@a874e9ecd7bb36efdad65429c6b35815f5a08f10 # v1.0.210
+        uses: anthropics/claude-code-action@55f40d5a5f8e26ab89392273c9ba4aa91db07a19 # v1.0.295
         with:
           claude_code_oauth_token: ${{ steps.claude_auth.outputs.token }}
           # Required: without it the action mints an App token that can write to the PR.

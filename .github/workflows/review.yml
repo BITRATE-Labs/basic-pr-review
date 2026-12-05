@@ -563,7 +563,7 @@ jobs:
             }
           claude_args: |
             --safe-mode
-            --model claude-opus-5
+            --model claude-opus-5-5
             --setting-sources user
             --max-turns 100
             --tools "Read"
